@@ -1,0 +1,10 @@
+{
+  "description": "prometheus-postgres-exporter Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "prometheus-postgres-exporter",
+    "repo": "https://prometheus-community.github.io/helm-charts",
+    "versionLimit": 4
+  }
+}
